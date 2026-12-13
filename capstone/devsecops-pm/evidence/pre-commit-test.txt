@@ -1,0 +1,12 @@
+Pre-commit Test
+
+Test: Deliberate shell script error
+File: capstone/devsecops-pm/bad-test.sh
+
+Result: REJECTED
+
+ShellCheck detected SC2086 because the variable was not quoted.
+The git commit was stopped by the pre-commit hook.
+
+Clean test:
+pre-commit run --all-files completed successfully after the test file was removed.

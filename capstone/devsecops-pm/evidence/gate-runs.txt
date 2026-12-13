@@ -1,0 +1,17 @@
+DevSecOps/IT-PM Gate Runs
+
+PR #23 - Week 11 Capstone Kickoff
+
+shell script lint: PASS
+Dockerfile lint: PASS
+Trivy security scan: PASS
+performance smoke test: PASS
+
+Existing required Deploy gates:
+tofu fmt and validate: PASS
+render the Prometheus chart: PASS
+security scan: PASS
+
+Notes:
+The new capstone checks were introduced as non-required checks. The existing three Deploy gates remained required.
+The Week 10 k6 test was expanded with a check success-rate threshold of greater than 99%.
