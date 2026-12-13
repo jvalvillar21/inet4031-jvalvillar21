@@ -1,0 +1,22 @@
+repos:
+  - repo: local
+    hooks:
+      - id: shellcheck
+        name: ShellCheck
+        entry: shellcheck
+        language: system
+        types: [shell]
+        files: ^capstone/
+
+      - id: yamllint
+        name: YAML lint
+        entry: /home/alvil007/devsecops-pm-venv/bin/yamllint
+        language: system
+        types: [yaml]
+        files: ^capstone/
+
+      - id: hadolint
+        name: Hadolint
+        entry: hadolint
+        language: system
+        files: ^capstone/.*Dockerfile$
