@@ -1,0 +1,41 @@
+=== DevSecOps/PM Evidence Collection ===
+Sun Dec 13 10:40:33 PM UTC 2026
+
+=== Git ===
+On branch week11-kickoff
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	capstone/
+
+nothing added to commit but untracked files present (use "git add" to track)
+fca7a3c Merge pull request #22 from jvalvillar21/document-week-10
+32d4f6a docs: add week 10 check script and runbook
+3e1d147 Merge pull request #20 from jvalvillar21/add-load-test-gate
+8ac6fc1 feat: add a k6 performance gate to pull requests
+68e6ec5 Merge pull request #19 from jvalvillar21/bound-the-query
+
+=== Kubernetes Node ===
+NAME       STATUS   ROLES           AGE   VERSION
+inet4031   Ready    control-plane   72d   v1.36.5+k3s1
+
+=== Kubernetes Pods ===
+NAME                           READY   STATUS    RESTARTS       AGE
+db-68dc786d-mc8l8              1/1     Running   4 (57m ago)    27d
+db-exporter-5bd684db7b-wkfwj   1/1     Running   5 (57m ago)    34d
+web-7b876d4578-pxx4m           1/1     Running   22 (56m ago)   27d
+
+=== Application Health ===
+{"status":"ok"}
+
+
+=== Required GitHub Checks ===
+tofu fmt and validate
+render the Prometheus chart
+security scan
+
+=== Recent Deployment Log ===
+2026-12-13 22:32:01 up to date at fca7a3c
+2026-12-13 22:34:01 up to date at fca7a3c
+2026-12-13 22:36:02 up to date at fca7a3c
+2026-12-13 22:38:01 up to date at fca7a3c
+2026-12-13 22:40:01 up to date at fca7a3c

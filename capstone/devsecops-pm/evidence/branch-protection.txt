@@ -1,0 +1,10 @@
+]633;E;echo "=== Week 11 Branch Protection Before State ===";5d14bd3b-52d0-4d2b-89f4-867488b8ac15]633;C=== Week 11 Branch Protection Before State ===
+Sun Dec 13 10:10:58 PM UTC 2026
+
+=== Required Checks on master ===
+tofu fmt and validate
+render the Prometheus chart
+security scan
+
+=== protect-master Ruleset ===
+{"id":26349026,"name":"protect-master","target":"branch","source_type":"Repository","source":"jvalvillar21/inet4031-jvalvillar21","enforcement":"active","conditions":{"ref_name":{"exclude":[],"include":["~DEFAULT_BRANCH"]}},"rules":[{"type":"pull_request","parameters":{"required_approving_review_count":0,"dismiss_stale_reviews_on_push":false,"required_reviewers":[],"require_code_owner_review":false,"require_last_push_approval":false,"required_review_thread_resolution":false,"require_extra_approval_for_unattributed_changes":true,"allowed_merge_methods":["merge","squash","rebase"]}},{"type":"required_status_checks","parameters":{"strict_required_status_checks_policy":false,"do_not_enforce_on_create":false,"required_status_checks":[{"context":"tofu fmt and validate"},{"context":"render the Prometheus chart"},{"context":"security scan"}]}}],"node_id":"RRS_lACqUmVwb3NpdG9yec5ShOQDzgGSDeI","created_at":"2026-11-02T07:04:00.799Z","updated_at":"2026-11-02T07:04:00.831Z","bypass_actors":[],"current_user_can_bypass":"never","_links":{"self":{"href":"https://api.github.com/repos/jvalvillar21/inet4031-jvalvillar21/rulesets/26349026"},"html":{"href":"https://github.com/jvalvillar21/inet4031-jvalvillar21/rules/26349026"}}}
