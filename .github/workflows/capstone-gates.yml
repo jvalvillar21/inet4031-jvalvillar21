@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run ShellCheck
-        run: shellcheck capstone/devsecops-pm/collect-evidence.sh
+        run: shellcheck capstone/devsecops-pm/*.sh
 
   hadolint:
     name: Dockerfile lint
