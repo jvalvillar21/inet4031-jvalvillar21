@@ -65,3 +65,19 @@ Result:
 The k6 performance gate rejected the deliberately unrealistic p(95) response-time threshold.
 The application checks still succeeded during the local test.
 This test pull request was not merged.
+
+
+PR #27 - Week 12 Capstone Build
+
+shell script lint: PASS
+Dockerfile lint: PASS
+Trivy security scan: PASS
+
+Existing required Deploy gates:
+tofu fmt and validate: PASS
+render the Prometheus chart: PASS
+security scan: PASS
+
+Result:
+The "good" Week 12 pull request passed the checks and was merged.
+The v1.0.0 web image was then deployed and the application health check passed.
