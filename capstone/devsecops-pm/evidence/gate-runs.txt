@@ -15,3 +15,53 @@ security scan: PASS
 Notes:
 The new capstone checks were introduced as non-required checks. The existing three Deploy gates remained required.
 The Week 10 k6 test was expanded with a check success-rate threshold of greater than 99%.
+
+
+PR #24 - Deliberate ShellCheck Failure
+
+shell script lint: FAIL - expected
+Dockerfile lint: PASS
+Trivy security scan: PASS
+
+Existing required Deploy gates:
+tofu fmt and validate: PASS
+render the Prometheus chart: PASS
+security scan: PASS
+
+Result:
+ShellCheck caught the deliberate shell script error.
+This test pull request was not merged.
+
+
+PR #25 - Deliberate Hadolint Failure
+
+Dockerfile lint: FAIL - expected
+shell script lint: PASS
+Trivy security scan: PASS
+
+Existing required Deploy gates:
+tofu fmt and validate: PASS
+render the Prometheus chart: PASS
+security scan: PASS
+
+Result:
+Hadolint caught the deliberate Dockerfile problem.
+This test pull request was not merged.
+
+
+PR #26 - Deliberate k6 Performance Failure
+
+performance smoke test: FAIL - expected
+shell script lint: PASS
+Dockerfile lint: PASS
+Trivy security scan: PASS
+
+Existing required Deploy gates:
+tofu fmt and validate: PASS
+render the Prometheus chart: PASS
+security scan: PASS
+
+Result:
+The k6 performance gate rejected the deliberately unrealistic p(95) response-time threshold.
+The application checks still succeeded during the local test.
+This test pull request was not merged.
