@@ -8,7 +8,7 @@ export const options = {
   duration: __ENV.DURATION || '1m',
   discardResponseBodies: true,
   thresholds: {
-    http_req_duration: ['p(95)<500'],
+    http_req_duration: ['p(95)<1'],
     http_req_failed: ['rate<0.01'],
     checks: ['rate>0.99'],
   },
