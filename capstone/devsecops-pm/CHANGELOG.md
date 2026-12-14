@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.1.0
+
+Second version release.
+
+### Changes
+
+- Added the application version to the `/health` response.
+- Updated the deployed web image to `week-4-web:v1.1.0`.
+
+### Testing
+
+- OpenTofu formatting and validation passed.
+- The `v1.1.0` image was built and imported into k3s before deployment.
+
 ## v1.0.0
 
 Initial DevSecOps and IT Project Management capstone release.
